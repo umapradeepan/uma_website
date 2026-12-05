@@ -33,7 +33,7 @@ header {
    height: 800px;
    min-height: 500px;
    width: 100%;
-   background: #161415 url(../images/header-background.png) no-repeat top center;
+   background: #161415 url(../images/background-cloud-rainbow.jpeg) no-repeat top center;
    background-size: cover !important;
 	-webkit-background-size: cover !important;
    text-align: center;
@@ -206,11 +206,13 @@ ul#nav li.current a { color: #F06000; }
    color: #7A7A7A;
 }
 #about .profile-pic {
-   position: relative;
-   width: 120px;
-   height: 120px;
-   border-radius: 100%;
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  object-fit: cover; /* Prevents stretching by cropping the edges cleanly */
+  object-position: center; /* Keeps your face centered (adjust to 'top' if needed) */
 }
+
 #about .contact-details { width: 41.66667%; }
 #about .download {
    width: 58.33333%;
