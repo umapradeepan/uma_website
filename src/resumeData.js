@@ -34,10 +34,20 @@ let resumeData = {
       }
     ],
     "work":[
+            {
+        "CompanyName":"Meta",
+        "specialization":"Software Engineer",
+        "MonthOfLeaving":"Spring 2025 - Current",
+        "YearOfLeaving":"",
+        "Achievements":[
+          "- Ads Infra: Ideated and implemented projects saving Meta $1.4M/yr in CPU costs. Enabled A/B testing of ad quality experiments for 3+ partner teams, yielding +$275K/day in revenue.",
+          "- AI: Collaborated with ML researchers to provide training data to make AI models better within specialized domains (intentionally vague)."
+        ]
+      },
       {
         "CompanyName":"Andromeda Surgical (YC S23)",
         "specialization":"Software Engineer",
-        "MonthOfLeaving":"Fall 2024 - current",
+        "MonthOfLeaving":"Fall 2024 - Spring 2025",
         "YearOfLeaving":"",
         "Achievements":[
           "- Successfully performed robotic HoLep procedure on cadaver using the system diagnostics framework I own, the primary line of defense for patient safety.",
